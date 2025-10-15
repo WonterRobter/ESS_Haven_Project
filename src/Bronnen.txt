@@ -1,0 +1,46 @@
+=== Bronnenlijst ===
+
+Deepsleep documentatie:
+- ESP32 forum: https://esp32.com/viewtopic.php?t=14397 (06/08/2025)
+- Espressif officiële documentatie: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/sleep_modes.html (06/08/2025)
+
+Formule afstand coördinaten:
+- Wikipedia – Haversine formula: https://en.wikipedia.org/wiki/Haversine_formula (05/08/2025)
+- Arduino wiskundefuncties: https://docs.arduino.cc/language-reference/#math (05/08/2025)
+
+AI’s:
+- ChatGPT: https://chatgpt.com/ (05-08/08/2025)
+- Microsoft Copilot: https://copilot.cloud.microsoft/ (05-08/08/2025)
+
+Hardware:
+- Grove GPS module documentatie: https://seeeddoc.github.io/Grove-GPS/ (05/08/2025)
+- ESP32 datasheet: https://www.espressif.com/en/products/socs/esp32/resources (08/08/2025)
+
+Arduino documentatie:
+- Algemene Arduino reference: https://docs.arduino.cc/language-reference/ (08/08/2025)
+- millis() functie: https://docs.arduino.cc/language-reference/en/functions/time/millis/ (08/08/2025)
+
+Libraries:
+- WiFi library: https://docs.arduino.cc/libraries/wifi/ (08/08/2025)
+- TinyGPSPlus library: https://github.com/mikalhart/TinyGPSPlus/tree/master (08/08/2025)
+- TinyGPSPlus examples: https://github.com/mikalhart/TinyGPSPlus/tree/master/examples (08/08/2025)
+- HTTPClient library: https://github.com/espressif/arduino-esp32/tree/master/libraries/HTTPClient (08/08/2025)
+
+Google services:
+- Google Drive: https://drive.google.com/drive (08/08/2025)
+- Google Sheets: https://docs.google.com/spreadsheets (08/08/2025)
+- Google Apps Script: https://script.google.com/ (08/08/2025)
+- Google Sheets API overview: https://developers.google.com/workspace/sheets/api/guides/concepts (08/08/2025)
+
+Grafana:
+- Grafana website: https://grafana.com/grafana/ (07/08/2025)
+- Grafana documentatie: https://grafana.com/docs/grafana/latest/ (07/08/2025)
+- Visualizations overzicht: https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/ (07/08/2025)
+- Time series visualizations: https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/time-series/ (07/08/2025)
+- Gauge visualizations: https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/gauge/ (07/08/2025)
+- Geomap visualizations: https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/geomap/ (07/08/2025)
+- YouTube — Google Sheets koppelen aan Grafana voor data-visualisatie (cold plunge monitoring): https://www.youtube.com/watch?v=ZTWY10K0GzY (08/08/2025)
+
+Behuizing:
+- 3D-model Cargo Benchy: https://www.printables.com/model/1212255-cargo-benchy (08/08/2025)
+- 3D-model Container: https://www.printables.com/model/703951-cargo-container-playmobil (08/08/2025)
